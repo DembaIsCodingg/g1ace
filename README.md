@@ -2,9 +2,8 @@
 
 # G1Ace — Official Ontario G1 Study Platform
 
-**Live App:** [https://dembaiscodingg.github.io/g1ace/](https://dembaiscodingg.github.io/g1ace/)
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/DembaIsCodingg/g1ace)
+**Live App (Vercel):** [https://g1ace.vercel.app](https://g1ace.vercel.app)  
+**Mirror (GitHub Pages):** [https://dembaiscodingg.github.io/g1ace/](https://dembaiscodingg.github.io/g1ace/)
 
 An interactive, clean, and easy-to-learn web application built to help you master the **Ontario G1 Knowledge Test** directly from official sources (*The Official MTO Driver’s Handbook* & Ontario Highway Traffic Act, including 2025 updates).
 
